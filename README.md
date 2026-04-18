@@ -68,7 +68,7 @@ model-index:
       value: 0.961
 ---
 
-## Model Card: Spectra-0 (anti-spoofing / bonafide vs spoof)
+## Model Card: Spectra-AASIST3 (anti-spoofing / bonafide vs spoof)
 
 `Spectra-AASIST3` is a model for **speech spoofing detection** (binary classification: `bonafide` vs `spoof`) from **raw audio waveforms**. Architecture: SSL encoder (`Wav2Vec2`) → MLP projection → `AASIST3` 2-class classifier.
 
@@ -82,7 +82,7 @@ On first run, the model will automatically download the SSL encoder `facebook/wa
 | Model     | ASVspoof19 LA | ASVspoof21 LA | ASVspoof21 DF | ASVspoof5 | ADD2022  | In-the-Wild |
 |-----------|--------|--------|--------|--------|--------|--------|
 | [Res2TCNGuard](https://github.com/mtuciru/Res2TCNGuard)      | 7.487  | 19.130 | 19.883 | 37.620 | 49.538 | 49.246 |
-| [AASIST3](https://huggingface.co/MTUCI/AASIST3)    | 27.585 | 37.407 | 33.099 | 41.001 | 47.192 | 39.626 |
+| [AASIST3](https://huggingface.co/lab260/AASIST3)    | 27.585 | 37.407 | 33.099 | 41.001 | 47.192 | 39.626 |
 | [XSLS](https://github.com/QiShanZhang/SLSforASVspoof-2021-DF)      | 0.231 | 7.714  | 4.220  | 17.688 | 33.951 | 7.453 |
 | [TCM-ADD](https://github.com/ductuantruong/tcm_add)       | **0.152** | 6.655  | 3.444 | 19.505 | 35.252 | 7.767 |
 | [DF Arena 1B](https://huggingface.co/Speech-Arena-2025/DF_Arena_1B_V_1)    | 43.793 | 40.137 | 42.994 | 35.333 | 42.139 | 17.598 |
@@ -92,11 +92,11 @@ On first run, the model will automatically download the SSL encoder `facebook/wa
 
 ### Clone from Hugging Face
 
-This repository is hosted on Hugging Face Hub: `https://huggingface.co/MTUCI/spectra_aasist3`.
+This repository is hosted on Hugging Face Hub: `https://huggingface.co/lab260/spectra_aasist3`.
 
 ```bash
 git lfs install
-git clone https://huggingface.co/MTUCI/spectra_aasist3
+git clone https://huggingface.co/lab260/spectra_aasist3
 cd spectra_aasist3
 ```
 
