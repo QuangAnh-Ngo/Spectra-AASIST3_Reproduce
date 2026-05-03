@@ -92,7 +92,7 @@ model-index:
     metrics:
     - name: Equal Error Rate
       type: Equal Error Rate
-      value: 6.502
+      value: 6.427
   - task:
       type: Speech Antispoofing
     dataset:
@@ -101,7 +101,7 @@ model-index:
     metrics:
     - name: Equal Error Rate
       type: Equal Error Rate
-      value: 14.481
+      value: 12.968
 ---
 
 ## Model Card: Spectra-AASIST3 (anti-spoofing / bonafide vs spoof)
