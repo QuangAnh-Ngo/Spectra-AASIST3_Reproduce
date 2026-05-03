@@ -66,6 +66,42 @@ model-index:
     - name: Equal Error Rate
       type: Equal Error Rate
       value: 0.961
+  - task:
+      type: Speech Antispoofing
+    dataset:
+      name: AD2R1
+      type: AD2R1
+    metrics:
+    - name: Equal Error Rate
+      type: Equal Error Rate
+      value: 0.727
+  - task:
+      type: Speech Antispoofing
+    dataset:
+      name: AD2R2
+      type: AD2R2
+    metrics:
+    - name: Equal Error Rate
+      type: Equal Error Rate
+      value: 1.806
+  - task:
+      type: Speech Antispoofing
+    dataset:
+      name: AD3R1
+      type: AD3R1
+    metrics:
+    - name: Equal Error Rate
+      type: Equal Error Rate
+      value: 6.502
+  - task:
+      type: Speech Antispoofing
+    dataset:
+      name: AD3R2
+      type: AD3R2
+    metrics:
+    - name: Equal Error Rate
+      type: Equal Error Rate
+      value: 14.481
 ---
 
 ## Model Card: Spectra-AASIST3 (anti-spoofing / bonafide vs spoof)
