@@ -1,0 +1,17 @@
+schema_version: 1
+system:
+  name: Spectra-AASIST3
+  slug: spectra-aasist3
+dataset:
+  id: SpeechAntiSpoofingBenchmarks/InTheWild
+  revision: a957f2582802cdb5964e118818c2e46b3d61aa35
+  split: test
+scores:
+  eer_percent: 1.2022241146120323
+  n_trials: 31779
+  n_skipped: 0
+arena:
+  url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena
+  system_url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3
+artifact:
+  scores_url: https://huggingface.co/lab260/Spectra-AASIST3/resolve/ab733e9cd6346fad70802be6aba05fe14ee8ceac/.eval_results/SpeechAntiSpoofingBenchmarks/InTheWild/scores.txt
