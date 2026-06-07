@@ -15,6 +15,7 @@ tags:
 
 [![EER% 0.00 on CD-ADD](https://img.shields.io/badge/EER%25%20on%20CD--ADD-0.00%25-brightgreen)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
 [![EER% 0.44 on SONAR](https://img.shields.io/badge/EER%25%20on%20SONAR-0.44%25-brightgreen)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
+[![EER% 0.51 on CVoiceFake_small](https://img.shields.io/badge/EER%25%20on%20CVoiceFake__small-0.51%25-brightgreen)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
 [![EER% 0.71 on CFAD](https://img.shields.io/badge/EER%25%20on%20CFAD-0.71%25-brightgreen)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
 [![EER% 0.83 on LibriSeVoc](https://img.shields.io/badge/EER%25%20on%20LibriSeVoc-0.83%25-brightgreen)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
 [![EER% 0.97 on ASVspoof2019_LA](https://img.shields.io/badge/EER%25%20on%20ASVspoof2019__LA-0.97%25-brightgreen)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
@@ -70,6 +71,7 @@ Each result is sha-pinned and reproducible from the score file via
 |---|---|---|---|---|---|
 | CD-ADD | test | **0.00** | 20,786 | 0 | modern neural-TTS deepfake |
 | SONAR | test | **0.44** | 3,948 | 0 | multilingual real-world deepfake |
+| CVoiceFake_small | test | **0.51** | 138,136 | 0 | multilingual TTS/vocoder deepfake |
 | CFAD | test | **0.71** | 62,999 | 0 | Chinese fake-audio detection |
 | LibriSeVoc | test | **0.83** | 18,487 | 0 | vocoder-based deepfake |
 | ASVspoof2019_LA | test | **0.97** | 71,237 | 0 | in-domain family |
