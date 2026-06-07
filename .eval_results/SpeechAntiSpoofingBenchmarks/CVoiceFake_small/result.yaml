@@ -1,0 +1,17 @@
+schema_version: 1
+system:
+  name: Spectra-AASIST3
+  slug: spectra-aasist3
+dataset:
+  id: SpeechAntiSpoofingBenchmarks/CVoiceFake_small
+  revision: eb60cf4d13993b583e9515db3d14c040d2404cf7
+  split: test
+scores:
+  eer_percent: 0.509683995922528
+  n_trials: 138136
+  n_skipped: 0
+arena:
+  url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena
+  system_url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3
+artifact:
+  scores_url: https://huggingface.co/lab260/Spectra-AASIST3/resolve/a8b53541341588ca9e46e991722fd5eb4a152cd5/.eval_results/SpeechAntiSpoofingBenchmarks/CVoiceFake_small/scores.txt
