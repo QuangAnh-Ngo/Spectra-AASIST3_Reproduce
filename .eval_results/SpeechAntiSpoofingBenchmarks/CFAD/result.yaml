@@ -1,0 +1,17 @@
+schema_version: 1
+system:
+  name: Spectra-AASIST3
+  slug: spectra-aasist3
+dataset:
+  id: SpeechAntiSpoofingBenchmarks/CFAD
+  revision: 53d7855c1c378524f7b7b1030bcb6b2caa327fe6
+  split: test
+scores:
+  eer_percent: 0.7095238095238096
+  n_trials: 62999
+  n_skipped: 0
+arena:
+  url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena
+  system_url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3
+artifact:
+  scores_url: https://huggingface.co/lab260/Spectra-AASIST3/resolve/1e56e594fe298ab0d886247f17bda1224fc5ffa7/.eval_results/SpeechAntiSpoofingBenchmarks/CFAD/scores.txt
