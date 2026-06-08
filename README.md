@@ -22,6 +22,7 @@ tags:
 [![EER% 1.20 on InTheWild](https://img.shields.io/badge/EER%25%20on%20InTheWild-1.20%25-brightgreen)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
 [![EER% 4.30 on ASVspoof2021_DF](https://img.shields.io/badge/EER%25%20on%20ASVspoof2021__DF-4.30%25-green)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
 [![EER% 4.38 on ASVspoof2021_LA](https://img.shields.io/badge/EER%25%20on%20ASVspoof2021__LA-4.38%25-green)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
+[![EER% 15.09 on ASVspoof5](https://img.shields.io/badge/EER%25%20on%20ASVspoof5-15.09%25-lightgrey)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
 [![arena tier](https://img.shields.io/endpoint?url=https://speechantispoofingbenchmarks-speechantispoofingarena.hf.space/badge/spectra-aasist3/tier.json)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
 [![arena rank](https://img.shields.io/endpoint?url=https://speechantispoofingbenchmarks-speechantispoofingarena.hf.space/badge/spectra-aasist3/rank.json)](https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3)
 
@@ -78,6 +79,7 @@ Each result is sha-pinned and reproducible from the score file via
 | InTheWild | test | **1.20** | 31,779 | 0 | out-of-domain (real-world) |
 | ASVspoof2021_DF | test | **4.30** | 611,829 | 0 | cross-dataset (deepfake) |
 | ASVspoof2021_LA | test | **4.38** | 181,566 | 0 | cross-dataset (logical access) |
+| ASVspoof5 | test | **15.09** | 680,774 | 0 | adversarial / hardest set |
 
 ## Usage
 
