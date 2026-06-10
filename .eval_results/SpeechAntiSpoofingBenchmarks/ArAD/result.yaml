@@ -1,0 +1,17 @@
+schema_version: 1
+system:
+  name: Spectra-AASIST3
+  slug: spectra-aasist3
+dataset:
+  id: SpeechAntiSpoofingBenchmarks/ArAD
+  revision: 178ac4d16093bae5a491383c1c715d9b500c0e6d
+  split: test
+scores:
+  eer_percent: 0.0
+  n_trials: 3570
+  n_skipped: 0
+arena:
+  url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena
+  system_url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3
+artifact:
+  scores_url: https://huggingface.co/lab260/Spectra-AASIST3/resolve/4dac422dd08832c1fea803c9ad63b2cc616358fd/.eval_results/SpeechAntiSpoofingBenchmarks/ArAD/scores.txt
