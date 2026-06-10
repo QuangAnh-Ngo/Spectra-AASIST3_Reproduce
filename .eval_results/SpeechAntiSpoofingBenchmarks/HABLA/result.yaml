@@ -1,0 +1,17 @@
+schema_version: 1
+system:
+  name: Spectra-AASIST3
+  slug: spectra-aasist3
+dataset:
+  id: SpeechAntiSpoofingBenchmarks/HABLA
+  revision: 838e27e16f87d4bd35f34a73c954209bb8bd33c3
+  split: test
+scores:
+  eer_percent: 0.026297335203366058
+  n_trials: 80816
+  n_skipped: 0
+arena:
+  url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena
+  system_url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3
+artifact:
+  scores_url: https://huggingface.co/lab260/Spectra-AASIST3/resolve/4719af79e9e4b4dbab7b2b90c75dd9bc2d6890ca/.eval_results/SpeechAntiSpoofingBenchmarks/HABLA/scores.txt
