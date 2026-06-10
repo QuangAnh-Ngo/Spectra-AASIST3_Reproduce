@@ -1,0 +1,17 @@
+schema_version: 1
+system:
+  name: Spectra-AASIST3
+  slug: spectra-aasist3
+dataset:
+  id: SpeechAntiSpoofingBenchmarks/DECRO
+  revision: 65a6d2d3443c92daaf18c53595e925a31dec0d89
+  split: test
+scores:
+  eer_percent: 0.7777244359097456
+  n_trials: 37314
+  n_skipped: 0
+arena:
+  url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena
+  system_url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3
+artifact:
+  scores_url: https://huggingface.co/lab260/Spectra-AASIST3/resolve/e60c6395960809b92cf0fcee8a1dbbd3a8107b45/.eval_results/SpeechAntiSpoofingBenchmarks/DECRO/scores.txt
