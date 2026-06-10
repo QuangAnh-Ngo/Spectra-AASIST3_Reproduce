@@ -1,0 +1,17 @@
+schema_version: 1
+system:
+  name: Spectra-AASIST3
+  slug: spectra-aasist3
+dataset:
+  id: SpeechAntiSpoofingBenchmarks/DeepVoice
+  revision: f3448ea0f8134cb8c68450a06bca3da49e2074da
+  split: test
+scores:
+  eer_percent: 3.615819209039548
+  n_trials: 5053
+  n_skipped: 0
+arena:
+  url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena
+  system_url: https://huggingface.co/spaces/SpeechAntiSpoofingBenchmarks/SpeechAntiSpoofingArena?system=spectra-aasist3
+artifact:
+  scores_url: https://huggingface.co/lab260/Spectra-AASIST3/resolve/8645b383c81316404cfd0262c13ddef7c7233a87/.eval_results/SpeechAntiSpoofingBenchmarks/DeepVoice/scores.txt
