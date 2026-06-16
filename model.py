@@ -2,7 +2,7 @@ import math
 
 import torch
 import torch.nn as nn
-from transformers import Wav2Vec2Model
+from transformers import Wav2Vec2Config, Wav2Vec2Model
 import torch.nn.functional as F
 from huggingface_hub import PyTorchModelHubMixin
 
@@ -202,10 +202,30 @@ class Wav2Vec2Encoder(nn.Module):
         self.output_hidden_states = output_hidden_states
         self.normalize_waveform = normalize_waveform
 
-        # Load Wav2Vec2 model
-        self.model = Wav2Vec2Model.from_pretrained(
-            model_name_or_path,
-            gradient_checkpointing=False)
+        # Load Wav2Vec2 model. The sentinel lets evaluation instantiate the
+        # XLS-R-300M architecture offline before loading all weights from a
+        # local checkpoint.
+        if model_name_or_path == "__xlsr_300m_config__":
+            config = Wav2Vec2Config(
+                hidden_size=1024,
+                num_hidden_layers=24,
+                num_attention_heads=16,
+                intermediate_size=4096,
+                feat_extract_norm="layer",
+                conv_dim=(512, 512, 512, 512, 512, 512, 512),
+                conv_stride=(5, 2, 2, 2, 2, 2, 2),
+                conv_kernel=(10, 3, 3, 3, 3, 2, 2),
+                conv_bias=True,
+                do_stable_layer_norm=True,
+                num_conv_pos_embeddings=128,
+                num_conv_pos_embedding_groups=16,
+                hidden_act="gelu",
+            )
+            self.model = Wav2Vec2Model(config)
+        else:
+            self.model = Wav2Vec2Model.from_pretrained(
+                model_name_or_path,
+                gradient_checkpointing=False)
         self.model.config.apply_spec_augment = False
         self.model.masked_spec_embed = None
 
@@ -915,9 +935,9 @@ class KANAASIST(nn.Module):
 
 
 class SpectraAASIST3(nn.Module, PyTorchModelHubMixin):
-    def __init__(self, **kwargs):
+    def __init__(self, ssl_model_name_or_path: str = "facebook/wav2vec2-xls-r-300m", **kwargs):
         super().__init__()
-        self.ssl_encoder = Wav2Vec2Encoder("facebook/wav2vec2-xls-r-300m",
+        self.ssl_encoder = Wav2Vec2Encoder(ssl_model_name_or_path,
                                            1024,
                                            None,
                                            0,

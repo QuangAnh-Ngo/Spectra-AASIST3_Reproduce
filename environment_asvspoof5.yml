@@ -1,0 +1,22 @@
+name: spectra_aasist3_eval
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9.25
+  - pytorch=1.13.1
+  - pytorch-cuda=11.7
+  - mkl=2025.0.0
+  - ucrt=10.0.22621.0
+  - vc=14.3
+  - numpy=1.26.4
+  - transformers=4.33.3
+  - tokenizers=0.13.3
+  - huggingface_hub
+  - safetensors
+  - pypdf
+  - pysoundfile
+  - tqdm
+  - cffi

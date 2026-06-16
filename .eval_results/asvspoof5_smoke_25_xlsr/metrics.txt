@@ -1,0 +1,8 @@
+CM SYSTEM
+	trials		= 20
+	bonafide	= 3
+	spoof		= 17
+	min DCF		= 0.000000000
+	min DCF threshold	= 1.168437839
+	EER		= 0.000000000 %
+	CLLR		= 0.236539328
